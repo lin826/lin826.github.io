@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>I-Ju Lin</title>
-<meta name="description" content="I-Ju Lin — software engineer at Klaviyo working on backend systems, embedded platforms, and on-device machine learning.">
+<meta name="description" content="I-Ju Lin — Member of Technical Staff at Fidian working on AI agent verification, recursive self-improvement, and on-device machine learning.">
 <style>
   :root {
     --bg: #ffffff;
@@ -97,25 +97,32 @@
 <main>
   <h1><span class="first">I-Ju</span> Lin</h1>
 
-  <p>I'm a software engineer at <a href="https://www.klaviyo.com/">Klaviyo</a> (🇺🇸), on the
-  AI &amp; Analytics Advanced Reporting team, where I work on Snowflake analytics pipelines and
-  Kubernetes-containerized Spark jobs orchestrated through Airflow on AWS.</p>
+  <p>I'm a Member of Technical Staff at <a href="https://fidian.ai/">Fidian</a> (🇺🇸), working on
+  AI agent verification and recursive self-improvement (RSI).</p>
 
-  <p>Before Klaviyo I spent two years at <a href="https://www.cognex.com/">Cognex</a> shipping
-  machine vision products from zero to one — Yocto embedded Linux, gRPC microservices, and
-  high-performance C++ inter-process communication. Along the way I was the founding AI engineer
-  at <a href="https://www.kardo.ai/">KardoAI</a> (NVIDIA Inception Program), building a FinTech LLM agent with tool-calling and
-  Mastercard API integrations, and interned at <a href="https://www.dell.com/en-us/lp/dt/industry-telecom">Dell</a> on bare-metal telemetry for telecommunications.
-  I started my career at <a href="https://corp.104.com.tw/en/home/">104 Corporation</a> in Taiwan (🇹🇼), building a TypeScript SDK for OAuth and
-  OpenID Connect.</p>
+  <p>Before Fidian, I was a software engineer at <a href="https://www.klaviyo.com/">Klaviyo</a> on
+  the AI &amp; Analytics Advanced Reporting team, working on Snowflake analytics pipelines and
+  Kubernetes-containerized Spark jobs orchestrated through Airflow on AWS. Prior to that, I spent
+  two years at <a href="https://www.cognex.com/">Cognex</a> shipping machine vision products from
+  zero to one — Yocto embedded Linux, gRPC microservices, and high-performance C++ inter-process
+  communication. Along the way I was the founding AI engineer at
+  <a href="https://www.kardo.ai/">KardoAI</a> (NVIDIA Inception Program), building a FinTech LLM
+  agent with tool-calling and Mastercard API integrations, and interned at
+  <a href="https://www.dell.com/en-us/lp/dt/industry-telecom">Dell</a> on bare-metal telemetry for
+  telecommunications. I started my career at
+  <a href="https://corp.104.com.tw/en/home/">104 Corporation</a> in Taiwan (🇹🇼), building a
+  TypeScript SDK for OAuth and OpenID Connect.</p>
 
   <p>I hold an M.Sc. in Computer Science from Boston University, where I served as International
   Student Relations Chair of the Graduate Student Organization, and an M.Sc. &amp; B.S. in Computer
   Science from National Tsing Hua University. My master's thesis was on self-supervised robotic
-  control using reinforcement learning, and I published human-computer interaction research at CHI.
-  These days I'm most excited about continual learning on small, on-device language models.</p>
+  control using reinforcement learning, and I have published research at NeurIPS (SLM-Agents
+  Workshop) and CHI. These days I'm most excited about AI agent verification, recursive
+  self-improvement, and continual learning on small, on-device language models.</p>
 
   <h2 id="news">news</h2>
+  <div class="news-item"><span class="date">Dec 2026</span><span>Our paper <a href="https://openreview.net/forum?id=0Pkq6nlplb">Continual On-Device Personalization of Small Language Models from Hindsight</a> (Online-SDFT) was accepted to the NeurIPS 2026 SLM-Agents Workshop!</span></div>
+  <div class="news-item"><span class="date">Sep 2026</span><span>Joined <a href="https://fidian.ai/">Fidian</a> as a Member of Technical Staff, working on AI agent verification and recursive self-improvement (RSI).</span></div>
   <div class="news-item"><span class="date">May 2026</span><span>Started <a href="https://github.com/lin826/SLM-Online-SDFT">Online-SDFT</a>: on-device continual learning from hindsight — a small language model rereads its own decisions once outcomes arrive and distills that hindsight into a LoRA adapter, running on Android. Prototyped with Zhang-Wei Hong and Kai-Chi Huang at <a href="https://www.sundai.club/projects/1114302b-4f7d-4f32-9365-3c9e52c1c462">the Sundai Hackathon</a>.</span></div>
   <div class="news-item"><span class="date">Mar 2026</span><span>Joined Klaviyo's AI &amp; Analytics Advanced Reporting team in Boston.</span></div>
   <div class="news-item"><span class="date">Jun 2024</span><span>Joined Cognex Corporation as a Software Engineer working on machine vision and embedded systems.</span></div>
@@ -123,6 +130,24 @@
   <div class="news-item"><span class="date">Apr 2020</span><span>Our paper on smart-home routine assistants was presented at CHI 2020.</span></div>
 
   <h2 id="publications">publications</h2>
+  <div class="pub">
+    <div class="title">Continual On-Device Personalization of Small Language Models from Hindsight</div>
+    <div class="authors"><span class="me">I-Ju Lin</span> and Zhang-Wei Hong</div>
+    <div class="venue">SLM-Agents: 1st Workshop on SLMs for Agentic Systems at NeurIPS 2026, Sydney, Australia, 2026</div>
+    <p>Introduces Online-SDFT (Online Self-Distillation Fine-Tuning), a continual personalization
+    method for on-device small language models that learns from delayed, implicit user feedback
+    without explicit labels or an external teacher. Using one frozen 230M base model as both an
+    adapter-enabled student and an adapter-disabled hindsight teacher, Online-SDFT distills
+    outcome-conditioned soft targets into a lightweight rank-4 LoRA adapter, outperforming ICL,
+    RAG, REINFORCE, and rejection fine-tuning on notification-routing personalization and running
+    end-to-end on Android.</p>
+    <div class="links">
+      <a href="https://openreview.net/forum?id=0Pkq6nlplb">OpenReview</a>
+      <a href="https://openreview.net/pdf?id=0Pkq6nlplb">PDF</a>
+      <a href="https://lin826.github.io/SLM-Online-SDFT/">Project</a>
+      <a href="https://github.com/lin826/SLM-Online-SDFT">Code</a>
+    </div>
+  </div>
   <div class="pub">
     <div class="title">Exploring the Design Space of User-System Communication for Smart-home Routine Assistants</div>
     <div class="authors">Yi-Shyuan Chiang, Ruei-Che Chang, Yi-Lin Chuang, Shih-Ya Chou, Hao-Ping Lee, <span class="me">I-Ju Lin</span>, Jian-Hua Jiang Chen, and Yung-Ju Chang</div>
@@ -140,10 +165,11 @@
   <h2 id="projects">projects</h2>
   <div class="proj">
     <span class="name"><a href="https://github.com/lin826/SLM-Online-SDFT">SLM-Online-SDFT</a></span> —
-    continual on-device fine-tuning for small language models: on-policy self-distillation with no
-    labels and no external teacher, distilling hindsight into a lightweight LoRA adapter on a
-    LiquidAI LFM2.5-230M model. Includes a notification-routing benchmark, a Colab notebook, and an
-    Android demo.
+    continual on-device fine-tuning for small language models (accepted at the NeurIPS 2026
+    SLM-Agents Workshop, <a href="https://openreview.net/forum?id=0Pkq6nlplb">paper</a>): on-policy
+    self-distillation with no labels and no external teacher, distilling hindsight into a
+    lightweight LoRA adapter on a LiquidAI LFM2.5-230M model. Includes a notification-routing
+    benchmark, a Colab notebook, and an Android demo.
   </div>
   <div class="proj">
     <span class="name">AI-based Prompt Optimizer</span> —
@@ -171,7 +197,7 @@
       <a href="https://github.com/lin826">github</a>
       <a href="https://www.linkedin.com/in/i-ju-lin/">linkedin</a>
     </div>
-    © 2026 I-Ju Lin · Hosted on <a href="https://pages.github.com/">GitHub Pages</a> · Last updated September 1, 2026
+    © 2026 I-Ju Lin · Hosted on <a href="https://pages.github.com/">GitHub Pages</a> · Last updated December 8, 2026
   </footer>
 </main>
 </body>
